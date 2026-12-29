@@ -1,4 +1,4 @@
-CFLAGS := -std=c17 -Wall -Wno-unused-result
+CFLAGS := -std=c23 -Wall -Wno-char-subscripts
 #CFLAGS += -fsanitize=address
 #CFLAGS += -fsanitize=undefined
 LDLIBS :=
@@ -19,6 +19,7 @@ CFLAGS += -D_POSIX_C_SOURCE=200809L
 LDLIBS += -lm
 endif
 
+all: day1 day2 day3 day4 day5 day6 day7 day8 day9 day10 day11 day12
 day1: day1.c
 day2: day2.c
 day3: day3.c

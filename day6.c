@@ -49,7 +49,7 @@ void connect(int x, int y)
 	}
 }
 
-void disconnect(x, y)
+void disconnect(int x, int y)
 {
 	erase(x, y);
 	erase(y, x);

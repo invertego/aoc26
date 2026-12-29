@@ -75,7 +75,7 @@ long long solve2(instr_t* instrs, int ninstrs)
 	long long bounds[400];
 	int nbounds = 0;
 
-	ranges[nranges++] = (range_t){ -1LL << 48, 1LL << 48, 1 };
+	ranges[nranges++] = (range_t){ -(1LL << 48), 1LL << 48, 1 };
 
 	for (int i = 0; i < ninstrs; i++) {
 		instr_t instr = instrs[i];
